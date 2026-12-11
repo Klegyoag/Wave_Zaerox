@@ -1,0 +1,46 @@
+{
+  "logo_file": "",
+  "screenshots": {
+    "home": "",
+    "audio_share": "",
+    "host_lobby": "",
+    "receiver_join": "",
+    "translation": "",
+    "sessions": ""
+  },
+  "release": {
+    "apk_url": "",
+    "play_store_url": "",
+    "version": "",
+    "min_android_version": "",
+    "supported_languages": [],
+    "supported_audio_methods": []
+  },
+  "pricing": {
+    "currency": "LKR",
+    "packages": [],
+    "host_paid_enabled": true,
+    "participant_cost_share_enabled": true,
+    "refund_policy": ""
+  },
+  "business": {
+    "brand": "ZAEROX",
+    "public_contact_email": "",
+    "legal_business_name": "",
+    "public_address": "",
+    "official_social_links": []
+  },
+  "hosting": {
+    "domain": "",
+    "platform": ""
+  },
+  "legal": {
+    "privacy_policy_approved": false,
+    "terms_approved": false,
+    "effective_date": ""
+  },
+  "support": {
+    "public_email": "",
+    "helpdesk_url": ""
+  }
+}
